@@ -1,0 +1,9 @@
+component: "@sls-next/serverless-component@3.7.0"
+
+name: yournotebook-frontend
+
+inputs:
+  bucketName: yournotebook-prod-frontend
+  cloudfront:
+    distributionId: E3N67LMSM930K7
+    comment: "YourNotebook frontend deployed via Lambda@Edge"
